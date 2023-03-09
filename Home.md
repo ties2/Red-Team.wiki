@@ -1,1 +1,1 @@
-Welcome to the Red-Team wiki!
+coming soon..
