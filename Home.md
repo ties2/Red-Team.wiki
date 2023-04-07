@@ -1,21 +1,21 @@
 # Red Team Course
 
 
-* Terminology of the red team
+* [Terminology of the red team](https://github.com/ties2/Red-Team/wiki/Terminology-of-the-red-team)
  
-* MITRE review framework
+* [MITRE review framework](https://github.com/ties2/Red-Team/wiki/MITRE-review-framework)
 
-* Familiarity with threat intelligence
+* [Familiarity with threat intelligence](https://github.com/ties2/Red-Team/wiki/Familiarity-with-threat-intelligence)
  
-* Formation of the red team and its duties
+* [Formation of the red team and its duties](https://github.com/ties2/Red-Team/wiki/Formation-of-the-red-team-and-its-duties)
 
 * Create access
 
-   * Check CVE of 2022
+   * [Check CVE of 2022](https://github.com/ties2/Red-Team/wiki/Check-CVE-of-2022)
 
-   * Client-side attack
+   * [Client-side attack](https://github.com/ties2/Red-Team/wiki/Client-side-attack)
 
-   * New social engineering techniques
+   * [New social engineering techniques](
  
 * Execution of malicious codes
    * using Trust Dev Tools
@@ -31,18 +31,18 @@
  
 * Bypass antivirus
   * code injection in the current process
-  * code injection in other process
+  * code injection in another process
   * code injection by APC
   * code injection by Fibers
   * inline obfuscation in cashes
  
 * Access to sensitive information
-  * execution of kerberoasting attack
-  * execution of Dcsync attack
-  * execution of Silver Ticket attack
-  * execution of Golden Ticket attack
-  * execution of Roost ASREP attack
-  * execution of NLL MNR attack
+  * Execution of kerberoasting attack
+  * Execution of Dcsync attack
+  * Execution of Silver Ticket attack
+  * Execution of Golden Ticket attack
+  * Execution of Roost ASREP attack
+  * Execution of NLL MNR attack
 
  
 * make access permanent
