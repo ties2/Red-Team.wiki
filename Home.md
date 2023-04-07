@@ -15,10 +15,10 @@
 
    * [Client-side attack](https://github.com/ties2/Red-Team/wiki/Client-side-attack)
 
-   * [New social engineering techniques](
+   * [New social engineering techniques](https://github.com/ties2/Red-Team/wiki/New-social-engineering-techniques)
  
 * Execution of malicious codes
-   * using Trust Dev Tools
+   * [using Trust Dev Tools](https://github.com/ties2/Red-Team/wiki/using-Trust-Dev-Tools)
    * using WMI
    * Using COM-Dcom
 
