@@ -23,7 +23,7 @@
    * Using COM-Dcom
 
  
-Increase access level 
+* Increase access level 
 Privilege Escalation by kernel vulnerability
 Privilege Escalation by user token
 Privilege Escalation by service token
