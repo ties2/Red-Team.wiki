@@ -6,10 +6,12 @@ Component Object Model (COM) is a technology that enables the creation of softwa
 
 **COM/DCOM provides a rich set of capabilities that can be exploited by attackers to gain unauthorized access to a system. Some of the ways in which attackers can exploit COM/DCOM include:**
 
-**Remote Code Execution: **
+
+Remote Code Execution:
+
 Attackers can exploit vulnerabilities in COM/DCOM to execute arbitrary code on a remote system.
 
-**Privilege Escalation: **
+**Privilege Escalation:
 Attackers can use COM/DCOM to escalate their privileges on a system to gain administrative access.
 
 **Elevation of Privilege: **
