@@ -22,31 +22,34 @@ Reflective DLL injection is a technique that involves loading a DLL directly int
 
 Code injection techniques used to bypass antivirus software can have a significant impact on computer systems. These techniques can allow attackers to execute malicious code on a computer system undetected, steal sensitive data, and take control of the system. The impact of code injection can range from a minor inconvenience to a major security breach, depending on the intent and severity of the attack.
 
-* Examples of Code Injection Attacks:
+## Examples of Code Injection Attacks:
 
-Zeus Banking Trojan:
+* Zeus Banking Trojan:
 The Zeus banking Trojan is a well-known example of a malware that uses code injection techniques to bypass antivirus software. Zeus uses process injection techniques to inject malicious code into legitimate processes, making it more difficult for antivirus software to detect the threat. The Zeus Trojan is capable of stealing sensitive information such as login credentials, banking information, and other types of personal data.
 
-Stuxnet Worm:
+* Stuxnet Worm:
 The Stuxnet worm is another example of a malware that uses code injection techniques to bypass antivirus software. Stuxnet uses a combination of DLL injection and rootkit techniques to hide its presence on a computer system. The Stuxnet worm was designed to target industrial control systems, specifically those used in nuclear facilities. The worm was successful in causing physical damage to centrifuges used to enrich uranium.
 
-Metasploit Framework:
+* Metasploit Framework:
 The Metasploit Framework is an open-source penetration testing tool that includes a variety of code injection techniques. The Metasploit Framework can be used to test the effectiveness of antivirus software by simulating a code injection attack. The Metasploit Framework is commonly used by security researchers and penetration testers to identify vulnerabilities in computer systems.
 
 Process injection is a technique used by attackers to insert malicious code into a running process on a computer system, with the aim of executing arbitrary code and maintaining persistence on the system. This technique is often used in advanced persistent threats (APTs) and other sophisticated attacks, as it allows attackers to evade detection by antivirus and other security software. There are several types of process injection techniques, including code injection into existing threads, remote thread injection, and process hollowing.
 
 Code Injection into Existing Threads
+
 This technique involves injecting malicious code into a running process by modifying an existing thread within the process. This method is commonly used to inject malicious code into trusted system processes like svchost.exe or explorer.exe. The attacker locates a running process and identifies a suitable thread within the process to inject their code into. Once the attacker has identified a thread, they inject their malicious code into the thread by overwriting the thread's memory with the malicious code.
 
 Remote Thread Injection
+
 Remote thread injection involves injecting a new thread into a running process and executing the attacker's code within that thread. This technique is used when the attacker cannot identify a suitable thread within the target process to inject their code into. The attacker first creates a new thread within the target process and then injects their malicious code into the newly created thread. The attacker then executes their code within the new thread, effectively injecting their code into the target process.
 
 Process Hollowing
+
 Process hollowing is a technique used by attackers to create a new instance of a legitimate process and replace its memory with the attacker's malicious code. This technique involves creating a new instance of the target process in a suspended state, and then modifying its memory so that it contains the attacker's malicious code instead of the legitimate code. Once the attacker has replaced the legitimate code with their own code, they resume the process, effectively injecting their code into the legitimate process.
 
 These process injection techniques are often used by attackers to execute malicious code on a compromised system, evade detection by antivirus and other security software, and maintain persistence on the system. In order to defend against process injection attacks, organizations can implement security measures such as endpoint detection and response (EDR) tools, application control, and privilege management.
 
-here is an example of process injection using code injection into existing threads:
+## here is an example of process injection using code injection into existing threads:
 
 Suppose an attacker wants to inject malicious code into a running process on a victim's computer. The attacker identifies a process that is running with elevated privileges, such as a system service. The attacker creates a DLL that contains the malicious code and then uses a tool such as DLL Injector to inject the DLL into the running process.
 
@@ -62,7 +65,7 @@ Process hollowing is another technique used for process injection. In process ho
 
 Overall, process injection is a powerful technique that attackers can use to bypass security measures and gain access to sensitive data. Organizations can defend against process injection by implementing security controls such as process monitoring, code signing, and memory protection mechanisms. Additionally, regular security awareness training for employees can help to prevent social engineering attacks that can lead to successful process injection.
 
-Sources:
+## Sources:
 
 https://www.fireeye.com/blog/threat-research/2020/06/understanding-process-injection-techniques.html
 https://www.malwaretech.com/2017/05/22/process-injection-explained/
