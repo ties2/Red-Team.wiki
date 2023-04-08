@@ -8,6 +8,21 @@ There are several ways that attackers can exploit the sudo caching mechanism. On
 
 Another technique is to use a tool like Mimikatz to extract the cached sudo credentials from memory. Mimikatz is a powerful tool used by attackers to extract plaintext passwords, hashes, and other sensitive information from memory on Windows and Unix-based systems. By using Mimikatz to extract the cached sudo credentials from memory, an attacker can use them to escalate their privileges without needing to know the user's password.
 
+
+## Exploiting the Sudo Cache Vulnerability
+
+The sudo cache vulnerability can be exploited in several ways, including the following:
+
+* Exploiting an unsecured user account - Attackers can gain access to a user's account through social engineering, password cracking, or other means. Once the attacker has access to the user's account, they can execute a sudo command before the user's credentials expire from the cache. This gives the attacker root access to the system.
+
+* Using a compromised application - Attackers can also exploit the sudo cache vulnerability by compromising an application that runs with root privileges. Once the application is compromised, the attacker can use it to execute a sudo command, which will cache their credentials and give them root access to the system.
+
+* Using a Trojan horse - Attackers can also use a Trojan horse to exploit the sudo cache vulnerability. The Trojan horse is a malicious program that is disguised as a legitimate application. Once the Trojan horse is installed on the system, it can execute a sudo command, which will cache the attacker's credentials and give them root access to the system.
+
+
+***
+
+
 ## Preventing Sudo Caching Vulnerabilities
 
 To prevent sudo caching vulnerabilities, there are several best practices that organizations can follow:
