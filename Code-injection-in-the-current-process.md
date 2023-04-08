@@ -2,24 +2,27 @@ Antivirus software is designed to protect a computer system by detecting and rem
 
 **Code Injection Techniques:**
 
-DLL Injection:
+* DLL Injection:
 
 DLL injection involves inserting a dynamic-link library (DLL) into the address space of a process. This technique is commonly used to modify the behavior of an application by injecting additional code. Attackers can use DLL injection to inject malicious code into a legitimate process, making it difficult for antivirus software to detect the threat. DLL injection is a common technique used by malware, rootkits, and other types of malicious software.
 
-Process Injection:
+* Process Injection:
+
 Process injection involves injecting malicious code into a running process on a computer system. Attackers can use this technique to inject malicious code into a trusted process, making it more difficult for antivirus software to detect the threat. Process injection techniques include code injection into existing threads, remote thread injection, and process hollowing.
 
-Thread Hijacking:
+* Thread Hijacking:
+
 Thread hijacking involves taking control of a thread within a running process and executing malicious code within that thread. This technique can be used to bypass antivirus software by executing malicious code within a trusted process. Thread hijacking is a commonly used technique in rootkits and other types of malware.
 
-Reflective DLL Injection:
+* Reflective DLL Injection:
+
 Reflective DLL injection is a technique that involves loading a DLL directly into memory without using the traditional DLL loading mechanism. This technique is commonly used by malware to bypass antivirus software by avoiding the use of a traditional DLL that can be detected by antivirus software.
 
-Impact on Computer Systems:
+* Impact on Computer Systems:
 
 Code injection techniques used to bypass antivirus software can have a significant impact on computer systems. These techniques can allow attackers to execute malicious code on a computer system undetected, steal sensitive data, and take control of the system. The impact of code injection can range from a minor inconvenience to a major security breach, depending on the intent and severity of the attack.
 
-Examples of Code Injection Attacks:
+* Examples of Code Injection Attacks:
 
 Zeus Banking Trojan:
 The Zeus banking Trojan is a well-known example of a malware that uses code injection techniques to bypass antivirus software. Zeus uses process injection techniques to inject malicious code into legitimate processes, making it more difficult for antivirus software to detect the threat. The Zeus Trojan is capable of stealing sensitive information such as login credentials, banking information, and other types of personal data.
