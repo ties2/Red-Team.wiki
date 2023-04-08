@@ -1,5 +1,28 @@
 Red teaming is a security testing methodology that involves using adversarial tactics and techniques to identify vulnerabilities in an organization's security defenses. One of the tools that red teams can use to accomplish their objectives is the Windows Management Instrumentation (WMI) interface. WMI is a powerful administrative tool built into the Windows operating system that enables IT administrators to manage and monitor the computers and servers in their networks. However, WMI can also be exploited by attackers to gain unauthorized access to sensitive data and systems. This essay will explore the use of WMI in red teaming, including its capabilities, limitations, and common attack techniques.
 
+**Advantages of Using WMI:**
+The advantages of using WMI in red teaming include:
+
+Built-in - WMI is a built-in feature of the Windows operating system, which means it is available on all Windows-based systems.
+
+Wide Range of Functionality - WMI provides a wide range of functionality that can be accessed remotely, including hardware and software inventory, process management, remote command execution, and persistence.
+
+Stealthy - WMI is a stealthy tool that can be used to execute commands without triggering antivirus or intrusion detection systems.
+
+Easy to Use - WMI can be accessed through scripting languages like PowerShell, which are easy to use and require minimal training.
+
+**Disadvantages of Using WMI:**
+The disadvantages of using WMI in red teaming include:
+
+Complexity - WMI can be complex and difficult to use, especially for novice red teamers.
+
+Limited Access - WMI may not provide access to all system functions and data, which can limit its usefulness in some scenarios.
+
+Dependencies - WMI may depend on other system components, which can make it vulnerable to attack if those components are compromised.
+
+Detection - WMI can be detected by advanced endpoint protection systems that monitor for suspicious activity.
+
+
 ## Capabilities of WMI:
 
 WMI provides a rich set of administrative functions that can be accessed programmatically through the WMI interface. Some of the capabilities of WMI that are relevant to red teaming include:
