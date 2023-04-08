@@ -19,7 +19,7 @@
  
 * Execution of malicious codes
    * [using Trust Dev Tools](https://github.com/ties2/Red-Team/wiki/using-Trust-Dev-Tools)
-   * using WMI
+   * [using WMI](https://github.com/ties2/Red-Team/wiki/Using-WMI)
    * Using COM-Dcom
 
  
