@@ -12,19 +12,24 @@ Remote Code Execution:
 Attackers can exploit vulnerabilities in COM/DCOM to execute arbitrary code on a remote system.
 
 Privilege Escalation:
+
 Attackers can use COM/DCOM to escalate their privileges on a system to gain administrative access.
 
 Elevation of Privilege: 
+
 Attackers can use COM/DCOM to elevate their privileges on a system to gain access to sensitive data.
 
-**Denial of Service: **
+Denial of Service:
+
 Attackers can exploit vulnerabilities in COM/DCOM to launch denial of service attacks on a system, thereby making it unavailable to legitimate users.
 
-**Example of Using COM/DCOM in Red Teaming**
+
+Example of Using COM/DCOM in Red Teaming
 
 The following are examples of how attackers could use COM/DCOM in Red Teaming:
 
-**Remote Code Execution: **
+Remote Code Execution: 
+
 Attackers can use COM/DCOM to execute arbitrary code on a remote system. For example, attackers could use a vulnerability in a Microsoft Windows COM component to execute code on a target system. The following is an example of how an attacker could exploit a vulnerability in the Windows Distributed Transaction Coordinator (MSDTC) component to execute arbitrary code on a target system:
 
 a. The attacker identifies a system running a vulnerable version of MSDTC.
@@ -37,7 +42,8 @@ d. The attacker then sends a request to the target system asking it to connect t
 
 e. When the target system connects to the DCOM object, the exploit is triggered, and the attacker gains control of the target system.
 
-**Privilege Escalation: **
+
+Privilege Escalation: 
 
 Attackers can use COM/DCOM to escalate their privileges on a system to gain administrative access. For example, attackers could use a vulnerability in the Microsoft Windows Object Manager to gain administrative access to a target system. The following is an example of how an attacker could exploit a vulnerability in the Object Manager to gain administrative access:
 a. The attacker identifies a system running a vulnerable version of the Object Manager.
