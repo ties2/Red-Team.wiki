@@ -38,7 +38,8 @@ There are several steps that organizations can take to mitigate service token vu
 
 Implementing the Principle of Least Privilege: One of the most effective ways to mitigate service token vulnerabilities is to implement the Principle of Least Privilege (PoLP). This principle states that users should be granted only the minimum level of privileges required to perform their tasks.
 
-****Types of Service Token Vulnerabilities:
+## Types of Service Token Vulnerabilities:
+
 There are several types of service token vulnerabilities that can be exploited for privilege escalation. Some of the common ones include:
 
 * Unquoted Service Path: 
@@ -56,3 +57,43 @@ This vulnerability occurs when a service's registry keys have weak permissions s
 * DLL Hijacking: 
 
 This vulnerability occurs when a service loads a DLL without specifying the full path or using a vulnerable search order. An attacker can exploit this vulnerability by placing a malicious DLL in a location where the service will load it instead of the legitimate DLL.
+
+### Examples of Service Token Vulnerabilities:
+
+
+Here are some real-world examples of service token vulnerabilities that have been exploited for privilege escalation:
+CVE-2018-6789: This vulnerability in the Exim mail server allowed an attacker to execute arbitrary code with root privileges by exploiting a service token vulnerability. The vulnerability was caused by the mail server not properly quoting the path to the pipe delivery program, allowing an attacker to execute a malicious script instead.
+
+**CVE-2018-19320: **
+
+This vulnerability in the OpenEMR medical practice management system allowed an attacker to execute arbitrary code with administrative privileges by exploiting a service token vulnerability. The vulnerability was caused by the service binary having weak permissions set, allowing an attacker to replace it with a malicious one.
+
+**CVE-2017-8464: **
+
+This vulnerability in the Windows Shell allowed an attacker to execute arbitrary code with elevated privileges by exploiting a service token vulnerability. The vulnerability was caused by the ShellExecute function not properly validating file associations, allowing an attacker to execute a malicious script instead of the intended executable.
+
+
+### Mitigating Service Token Vulnerabilities:
+
+Here are some ways to mitigate service token vulnerabilities and prevent privilege escalation:
+
+* Set Strong Permissions: Ensure that services have strong permissions set on their binaries and configuration files, so that only administrative users can modify or replace them.
+
+* Use Quoted Paths: Ensure that service paths are enclosed in quotes to prevent exploitation of unquoted service path vulnerabilities.
+
+* Use Strong Registry Key Permissions: Ensure that service registry keys have strong permissions set, so that only administrative users can modify or replace them.
+
+* Use Full DLL Paths: Ensure that services use full paths when loading DLLs, to prevent exploitation of DLL hijacking vulnerabilities.
+
+* Keep Software Up-to-Date: Ensure that software is kept up-to-date with the latest security patches to prevent exploitation of known vulnerabilities.
+
+* Use Privilege Separation: Use privilege separation to minimize the impact of a successful exploit by separating the service from the system and user context.
+
+* Use Anti-Malware Software: Use anti-malware software to detect and block malicious activity on the system.
+
+Conclusion:
+Service token vulnerabilities are a common vector for privilege escalation attacks. By exploiting these vulnerabilities, an attacker can elevate their privileges and gain access to sensitive system resources. It is important for organizations to take steps to mitigate these vulnerabilities and
+
+
+
+
