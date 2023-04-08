@@ -8,19 +8,29 @@ There are several ways that attackers can exploit the sudo caching mechanism. On
 
 Another technique is to use a tool like Mimikatz to extract the cached sudo credentials from memory. Mimikatz is a powerful tool used by attackers to extract plaintext passwords, hashes, and other sensitive information from memory on Windows and Unix-based systems. By using Mimikatz to extract the cached sudo credentials from memory, an attacker can use them to escalate their privileges without needing to know the user's password.
 
-Preventing Sudo Caching Vulnerabilities
+## Preventing Sudo Caching Vulnerabilities
 
 To prevent sudo caching vulnerabilities, there are several best practices that organizations can follow:
 
-Disable sudo caching altogether: While sudo caching can be convenient for users, it also increases the risk of privilege escalation attacks. To minimize this risk, organizations can disable sudo caching altogether, requiring users to re-enter their password every time they want to run a command with elevated privileges.
+* Disable sudo caching altogether: 
 
-Set shorter caching periods: If sudo caching is necessary for organizational workflows, administrators should set shorter caching periods to minimize the risk of exploitation. By setting shorter caching periods, organizations can reduce the window of opportunity for attackers to exploit cached credentials.
+While sudo caching can be convenient for users, it also increases the risk of privilege escalation attacks. To minimize this risk, organizations can disable sudo caching altogether, requiring users to re-enter their password every time they want to run a command with elevated privileges.
 
-Monitor sudo usage: Organizations should monitor sudo usage to detect any unusual activity or patterns. By monitoring sudo usage, administrators can detect and respond to privilege escalation attacks more quickly, before they can cause significant damage.
+* Set shorter caching periods: 
 
-Use multifactor authentication: Multifactor authentication can provide an additional layer of security, even if an attacker manages to obtain a user's password. By requiring a second factor, such as a biometric scan or a one-time code, organizations can significantly reduce the risk of privilege escalation attacks.
+If sudo caching is necessary for organizational workflows, administrators should set shorter caching periods to minimize the risk of exploitation. By setting shorter caching periods, organizations can reduce the window of opportunity for attackers to exploit cached credentials.
 
-Keep systems up to date: As with any security vulnerability, it is essential to keep systems up to date with the latest security patches and updates. By applying security updates as soon as they become available, organizations can minimize the risk of exploitation.
+* Monitor sudo usage: 
+
+Organizations should monitor sudo usage to detect any unusual activity or patterns. By monitoring sudo usage, administrators can detect and respond to privilege escalation attacks more quickly, before they can cause significant damage.
+
+* Use multifactor authentication: 
+
+Multifactor authentication can provide an additional layer of security, even if an attacker manages to obtain a user's password. By requiring a second factor, such as a biometric scan or a one-time code, organizations can significantly reduce the risk of privilege escalation attacks.
+
+* Keep systems up to date: 
+
+As with any security vulnerability, it is essential to keep systems up to date with the latest security patches and updates. By applying security updates as soon as they become available, organizations can minimize the risk of exploitation.
 
 Conclusion
 
