@@ -27,7 +27,7 @@
   * [Privilege Escalation by kernel vulnerability](https://github.com/ties2/Red-Team/wiki/_new)
   * [Privilege Escalation by user token](https://github.com/ties2/Red-Team/wiki/Privilege-Escalation-by-user-token)
   * [Privilege Escalation by service token](https://github.com/ties2/Red-Team/wiki/Privilege-Escalation-by-service-token)
-  * Privilege Escalation by sudo cash
+  * [Privilege Escalation by sudo cash](https://github.com/ties2/Red-Team/wiki/Privilege-Escalation-by-sudo-cash)
  
 * Bypass antivirus
   * code injection in the current process
