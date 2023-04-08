@@ -11,10 +11,10 @@ Remote Code Execution:
 
 Attackers can exploit vulnerabilities in COM/DCOM to execute arbitrary code on a remote system.
 
-**Privilege Escalation:
+Privilege Escalation:
 Attackers can use COM/DCOM to escalate their privileges on a system to gain administrative access.
 
-**Elevation of Privilege: **
+Elevation of Privilege: 
 Attackers can use COM/DCOM to elevate their privileges on a system to gain access to sensitive data.
 
 **Denial of Service: **
