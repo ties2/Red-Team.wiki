@@ -24,7 +24,7 @@
 
  
 * Increase access level 
-  * Privilege Escalation by kernel vulnerability
+  * [Privilege Escalation by kernel vulnerability](https://github.com/ties2/Red-Team/wiki/_new)
   * Privilege Escalation by user token
   * Privilege Escalation by service token
   * Privilege Escalation by sudo cash
