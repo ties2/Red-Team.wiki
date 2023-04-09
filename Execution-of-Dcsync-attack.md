@@ -26,18 +26,18 @@ As mentioned earlier, the DCSync attack is executed using Mimikatz. Mimikatz is 
 
 Organizations can take several measures to prevent DCSync attacks. Some of the key preventive measures are:
 
-Limit the privileges of user accounts within the network.
+* Limit the privileges of user accounts within the network.
 
-Implement two-factor authentication for all user accounts.
+* Implement two-factor authentication for all user accounts.
 
-Implement strong password policies that require users to create complex passwords and change them regularly.
+* Implement strong password policies that require users to create complex passwords and change them regularly.
 
-Monitor network activity for suspicious behavior and investigate any anomalous activity.
+* Monitor network activity for suspicious behavior and investigate any anomalous activity.
 
-Regularly update and patch systems to prevent the exploitation of known vulnerabilities.
+* Regularly update and patch systems to prevent the exploitation of known vulnerabilities.
 
-Disable the use of LM hash authentication, as it is vulnerable to cracking attacks.
+* Disable the use of LM hash authentication, as it is vulnerable to cracking attacks.
 
-Conclusion:
+## Conclusion:
 
 DCSync attack is a powerful technique used by attackers to gain access to sensitive information within the network. It highlights the importance of implementing strong security measures to prevent unauthorized access to information. Organizations need to ensure that user accounts are limited in privileges, strong password policies are enforced, and two-factor authentication is implemented. Additionally, monitoring network activity for suspicious behavior and regularly updating systems with the latest patches can significantly reduce the risk of DCSync attacks.
