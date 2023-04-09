@@ -38,7 +38,7 @@
  
 * Access to sensitive information
   * [Execution of kerberoasting attack](https://github.com/ties2/Red-Team/wiki/Execution-of-kerberoasting-attack)
-  * Execution of Dcsync attack
+  * [Execution of Dcsync attack](https://github.com/ties2/Red-Team/wiki/Execution-of-Dcsync-attack)
   * Execution of Silver Ticket attack
   * Execution of Golden Ticket attack
   * Execution of Roost ASREP attack
