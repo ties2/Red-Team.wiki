@@ -52,10 +52,10 @@
   * [Shimming](https://github.com/ties2/Red-Team/wiki/Shimming)
  
 * Lateral movement
-  * access to other systems (WinRS and WinRM)
-  * access to other systems (WMI)
-  * access to other systems by Dcom
-  * Pass the Hash
-  * Tunnel and Socks
+  * [access to other systems (WinRS and WinRM)](https://github.com/ties2/Red-Team/wiki/access-to-other-systems-(WinRS-and-WinRM))
+  * [access to other systems (WMI)](https://github.com/ties2/Red-Team/wiki/access-to-other-systems-(WMI))
+  * [access to other systems by Dcom](
+  * [Pass the Hash](
+  * [Tunnel and Socks]
 
 
