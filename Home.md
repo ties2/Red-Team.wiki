@@ -48,7 +48,7 @@
 * make access permanent
   * [NTP Hijack](https://github.com/ties2/Red-Team/wiki/NTP-Hijack)
   * [WMI-Sub Scription](https://github.com/ties2/Red-Team/wiki/WMI-Sub-Scription)
-  * [Logon-helper](
+  * [Logon-helper](https://github.com/ties2/Red-Team/wiki/Logon-helper)
   * [Shimming](
  
 * Lateral movement
