@@ -49,7 +49,7 @@
   * [NTP Hijack](https://github.com/ties2/Red-Team/wiki/NTP-Hijack)
   * [WMI-Sub Scription](https://github.com/ties2/Red-Team/wiki/WMI-Sub-Scription)
   * [Logon-helper](https://github.com/ties2/Red-Team/wiki/Logon-helper)
-  * [Shimming](
+  * [Shimming](https://github.com/ties2/Red-Team/wiki/Shimming)
  
 * Lateral movement
   * access to other systems (WinRS and WinRM)
