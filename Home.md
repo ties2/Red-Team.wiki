@@ -46,10 +46,10 @@
 
  
 * make access permanent
-  * NTP Hijack
-  * WMI-Sub Scription
-  * Logon-helper
-  * Shimming
+  * [NTP Hijack](https://github.com/ties2/Red-Team/wiki/NTP-Hijack)
+  * [WMI-Sub Scription](https://github.com/ties2/Red-Team/wiki/WMI-Sub-Scription)
+  * [Logon-helper](
+  * [Shimming](
  
 * Lateral movement
   * access to other systems (WinRS and WinRM)
