@@ -1,4 +1,4 @@
-# Red Team Course
+# Red Team Topics
 
 
 * [Terminology of the red team](https://github.com/ties2/Red-Team/wiki/Terminology-of-the-red-team)
