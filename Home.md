@@ -37,7 +37,7 @@
   * [inline obfuscation in cashes](https://github.com/ties2/Red-Team/wiki/inline-obfuscation-in-cashes)
  
 * Access to sensitive information
-  * Execution of kerberoasting attack
+  * [Execution of kerberoasting attack](https://github.com/ties2/Red-Team/wiki/Execution-of-kerberoasting-attack)
   * Execution of Dcsync attack
   * Execution of Silver Ticket attack
   * Execution of Golden Ticket attack
