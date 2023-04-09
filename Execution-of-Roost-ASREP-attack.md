@@ -22,6 +22,6 @@ With the user's password, the attacker can then gain access to the user's accoun
 
 ## Sources:
 
-Mollema, D. (2019, January 23). Abusing Kerberos AS-REP Roasting. Retrieved from https://dirkjanm.io/abusing-kerberos-as-rep-roasting/
-Mudge, R. (2019, February 22). Detection Lab: Blue Team Training - Week 8. Retrieved from https://medium.com/@jorgeorchilles/detection-lab-blue-team-training-week-8-2d1e36a53212
-Impacket GitHub repository. (n.d.). Retrieved from https://github.com/SecureAuthCorp/impacket
+* Mollema, D. (2019, January 23). Abusing Kerberos AS-REP Roasting. Retrieved from https://dirkjanm.io/abusing-kerberos-as-rep-roasting/
+* Mudge, R. (2019, February 22). Detection Lab: Blue Team Training - Week 8. Retrieved from https://medium.com/@jorgeorchilles/detection-lab-blue-team-training-week-8-2d1e36a53212
+* Impacket GitHub repository. (n.d.). Retrieved from https://github.com/SecureAuthCorp/impacket
