@@ -31,8 +31,8 @@
  
 * Bypass antivirus
   * [code injection in the current process](https://github.com/ties2/Red-Team/wiki/Code-injection-in-the-current-process)
-  * code injection in another process
-  * code injection by APC
+  * [code injection in another process](https://github.com/ties2/Red-Team/wiki/Code-injection-in-another-process)
+  * [code injection by APC](
   * code injection by Fibers
   * inline obfuscation in cashes
  
