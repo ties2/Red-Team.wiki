@@ -39,10 +39,10 @@
 * Access to sensitive information
   * [Execution of kerberoasting attack](https://github.com/ties2/Red-Team/wiki/Execution-of-kerberoasting-attack)
   * [Execution of Dcsync attack](https://github.com/ties2/Red-Team/wiki/Execution-of-Dcsync-attack)
-  * Execution of Silver Ticket attack
-  * Execution of Golden Ticket attack
-  * Execution of Roost ASREP attack
-  * Execution of NLL MNR attack
+  * [Execution of Silver Ticket attack](https://github.com/ties2/Red-Team/wiki/Execution-of-Silver-Ticket-attack)
+  * [Execution of Golden Ticket attack](https://github.com/ties2/Red-Team/wiki/Execution-of-Golden-Ticket-attack)
+  * [Execution of Roost ASREP attack](https://github.com/ties2/Red-Team/wiki/Execution-of-Roost-ASREP-attack)
+  * [Execution of NLL MNR attack](https://github.com/ties2/Red-Team/wiki/Execution-of-NLL-MNR-attack)
 
  
 * make access permanent
