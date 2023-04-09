@@ -32,9 +32,9 @@
 * Bypass antivirus
   * [code injection in the current process](https://github.com/ties2/Red-Team/wiki/Code-injection-in-the-current-process)
   * [code injection in another process](https://github.com/ties2/Red-Team/wiki/Code-injection-in-another-process)
-  * [code injection by APC](
-  * code injection by Fibers
-  * inline obfuscation in cashes
+  * [code injection by APC](https://github.com/ties2/Red-Team/wiki/code-injection-by-APC)
+  * [code injection by Fibers](https://github.com/ties2/Red-Team/wiki/code-injection-by-Fibers)
+  * [inline obfuscation in cashes](https://github.com/ties2/Red-Team/wiki/inline-obfuscation-in-cashes)
  
 * Access to sensitive information
   * Execution of kerberoasting attack
