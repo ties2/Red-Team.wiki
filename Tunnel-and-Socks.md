@@ -24,6 +24,6 @@ One key step is to implement strict access controls and segmentation within the 
 
 Additionally, organizations can implement tools such as network traffic analysis and intrusion detection systems, which can help to detect suspicious traffic patterns and identify potential lateral movement attempts.
 
-* Conclusion:
+Conclusion:
 
 Lateral movement is a key component of any successful attack on a network, and attackers are increasingly turning to methods such as tunneling and Socks in order to bypass security measures and move laterally within the network. Defending against these methods can be challenging, but organizations can take steps to reduce their risk by implementing strict access controls and network segmentation, as well as using tools such as network traffic analysis and intrusion detection systems to detect and respond to potential lateral movement attempts.
