@@ -59,3 +59,6 @@
   * [Tunnel and Socks](https://github.com/ties2/Red-Team/wiki/Tunnel-and-Socks)
 
 
+***
+
+[Types of Attacks](https://github.com/ties2/Red-Team/wiki/Types-of-Attacks)
