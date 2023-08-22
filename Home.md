@@ -62,3 +62,6 @@
 ***
 
 [Types of Attacks](https://github.com/ties2/Red-Team/wiki/Types-of-Attacks)
+
+[Red Team playbook](bb)
+
