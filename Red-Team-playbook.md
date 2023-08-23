@@ -1,12 +1,16 @@
-2 Before the Snap - Red Team Recon
-Monitoring an Environment
-Regular Nmap Diffing
-Web Screenshots
-Cloud Scanning
-Network/Service Search Engines Manually Parsing SSL Certificates Subdomain Discovery
-Github Cloud Emails
-Additional Open Source Resources
-Conclusion
+# 2 Before the Snap - Red Team Recon
+## Monitoring an Environment
+### Regular Nmap Diffing
+### Web Screenshots
+### Cloud Scanning
+### Network/Service Search Engines 
+### Manually Parsing SSL Certificates 
+### Subdomain Discovery
+### Github 
+### Cloud 
+### Emails
+### Additional Open Source Resources
+
 3 The Throw - Web Application Exploitation
 Bug Bounty Programs:
 Web Attacks Introduction - Cyber Space Kittens
