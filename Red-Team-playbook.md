@@ -10,30 +10,30 @@
 ### Cloud 
 ### Emails
 ### Additional Open Source Resources
-
-3 The Throw - Web Application Exploitation
-Bug Bounty Programs:
-Web Attacks Introduction - Cyber Space Kittens
-The Red Team Web Application Attacks
-Chat Support Systems Lab
-Cyber Space Kittens: Chat Support Systems
-Setting Up Your Web Application Hacking Machine Analyzing a Web Application
-Web Discovery
-Cross-Site Scripting XSS
-Blind XSS
-DOM Based XSS
-Advanced XSS in NodeJS
-XSS to Compromise
-NoSQL Injections
-Deserialization Attacks
-Template Engine Attacks - Template Injections
-                                                  
-JavaScript and Remote Code Execution Server Side Request Forgery (SSRF)
-XML eXternal Entities (XXE)
-Advanced XXE - Out Of Band (XXE-OOB)
-Conclusion
+***
+# 3 The Throw - Web Application Exploitation
+## Bug Bounty Programs:
+## Web Attacks Introduction - Cyber Space Kittens
+### The Red Team Web Application Attacks
+### Chat Support Systems Lab
+## Cyber Space Kittens: Chat Support Systems
+### Setting Up Your Web Application Hacking Machine Analyzing a Web Application
+### Web Discovery
+### Cross-Site Scripting XSS
+### Blind XSS
+### DOM Based XSS
+### Advanced XSS in NodeJS
+### XSS to Compromise
+### NoSQL Injections
+### Deserialization Attacks
+### Template Engine Attacks - Template Injections                                            
+### JavaScript and Remote Code Execution Server Side Request Forgery (SSRF)
+### XML eXternal Entities (XXE)
+### Advanced XXE - Out Of Band (XXE-OOB)
+***
 4 The Drive - Compromising the Network
-Finding Credentials from Outside the Network Advanced Lab
+## Finding Credentials from Outside the Network 
+Advanced Lab
 Moving Through the Network
 Setting Up the Environment - Lab Network
 On the Network with No Credentials Responder
