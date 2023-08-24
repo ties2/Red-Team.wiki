@@ -58,7 +58,9 @@
   * [Pass the Hash](https://github.com/ties2/Red-Team/wiki/Pass-the-Hash)
   * [Tunnel and Socks](https://github.com/ties2/Red-Team/wiki/Tunnel-and-Socks)
 
-* Active directory attack
+* [Active directory attack](https://github.com/ties2/Red-Team/wiki/Active-directory-attack)
+
+GOAd Active directory Lab : 
 
  * Password reuse between computer (PTH)
  * Spray User = Password
