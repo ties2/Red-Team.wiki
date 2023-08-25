@@ -10,3 +10,6 @@ Active Directory Attack
 * Hard-coded Credentials
 * LDAP Reconnaissance 
 * NTDS.dit Extraction 
+
+[Active Directory Attacks and Security Measures](https://medium.com/@nirvana.elahi/active-directory-attacks-and-security-measures-484174b42cd5
+)
