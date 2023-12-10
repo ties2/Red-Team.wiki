@@ -60,52 +60,6 @@
 
 * [Active directory attack](https://github.com/ties2/Red-Team/wiki/Active-directory-attack)
 
-GOAd Active directory Lab : 
-
- * Password reuse between computer (PTH)
- * Spray User = Password
- * Password in description
- * SMB share anonymous
- * SMB not signed
- * Responder
- * Zerologon
- * Windows defender
- * ASREPRoast
- * Kerberoasting
- * AD Acl abuse
- * Unconstraint delegation
- * Ntlm relay
- * Constrained delegation
- * Install MSSQL
- * MSSQL trusted link
- * MSSQL impersonate
- * Install IIS
- * Upload asp app
- * Multiples forest
- * Anonymous RPC user listing
- * Child parent domain
- * Generate certificate and enable ldaps
- * ADCS - ESC 1/2/3/8
- * Certifry
- * Samaccountname/nopac
- * Petitpotam unauthent
- * Printerbug
- * Drop the mic
- * Shadow credentials
- * Mitm6
- * Add LAPS
- * GPO abuse
- * Add Webdav
- * Add RDP bot
- * Add full proxmox integration
- * Add Gmsa
- * Add PPL
- * Add Credential Guard
- * Add Applocker
- * Zone transfert
- * Wsus
- * Sccm
- * Exchange
 
 ***
 
