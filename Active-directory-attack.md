@@ -11,8 +11,13 @@ Active Directory Attack
 * LDAP Reconnaissance 
 * NTDS.dit Extraction 
 
+
+***
+
+* some useful essay:
 [Active Directory Attacks and Security Measures](https://medium.com/@nirvana.elahi/active-directory-attacks-and-security-measures-484174b42cd5
 )
+***
 [active-directory-a-comprehensive-exploration-of-functionality-and-advanced-security-paradigms](https://medium.com/@nirvana.elahi/active-directory-a-comprehensive-exploration-of-functionality-and-advanced-security-paradigms-f59c2899ce30)
 ***
 
