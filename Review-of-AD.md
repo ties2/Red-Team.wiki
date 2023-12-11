@@ -31,6 +31,8 @@ let's organize the mentioned groups by their access level in ascending order:
 7.	Enterprise Admins:
 •	Access Level: Highest level of administrative access across all domains in a forest. Can make changes to the entire forest, including adding or removing domains and managing trust relationships. Crucial for overarching forest-wide administration.
 
+***
+
 A Security Identifier (SID) is a unique alphanumeric identifier that is assigned to each security principal (such as a user, group, or computer) in a Windows operating system. SIDs are used internally by Windows to identify and manage security principals, and they play a crucial role in access control and security.
 Here are key points about SIDs:
 1.	Uniqueness:
@@ -57,6 +59,7 @@ whoami /user
 •	Locate the user, right-click, and select "Properties."
 •	In the "Object" tab, you will find the ObjectSID.
 Remember to replace "username" with the actual username of the user you want to check.
+
 The whoami command is a built-in utility in Windows that displays information about the current user. When used with the /? option, it provides information about the available command-line options. Here is the output of whoami /?:
 plaintextCopy code
 WHOAMI [/UPN | /FQDN | /LOGONID] [/USER | /GROUPS | /PRIV | /ALL] /UPN Display the user name in User Principal Name (UPN) format. /FQDN Display the user name in Fully Qualified Domain Name (FQDN) format. /LOGONID Display the logon ID of the current user. /USER Display the user name and security identifier (SID). /GROUPS Display the groups to which the current user belongs. /PRIV Display the security privileges of the current user. /ALL Display all information. Examples: WHOAMI /? WHOAMI WHOAMI /USER WHOAMI /USER /UPN WHOAMI /USER /FQDN WHOAMI /GROUPS WHOAMI /PRIV WHOAMI /ALL 
@@ -69,33 +72,47 @@ Here's a brief explanation of some of the commonly used options:
 •	/PRIV: Displays the security privileges of the current user.
 •	/ALL: Displays all available information.
 
-o	Tools 
-•	Impacket or the Windows version 
+
+
+***
+
+## Tools 
+
+### Impacket or the Windows version 
+
 Impacket:
 Description: Impacket is a collection of Python classes focused on providing low-level programmatic access to network protocols. It's commonly used for crafting and manipulating network packets and protocols.
 Reference: [Impacket GitHub Repository](https://github.com/SecureAuthCorp/impacket)
 
-•	Responder
+### Responder
 Responder:
 Description: Responder is a tool designed for LLMNR, NBT-NS, and MDNS poisoning. It is used to capture credentials by tricking network hosts into sending authentication requests.
 Reference: [Responder GitHub Repository](https://github.com/lgandx/Responder)
-•	InveighZero
+
+### InveighZero
 InveighZero:
 Description: InveighZero is a Windows C# LLMNR, NBT-NS, and MDNS responder with built-in HTTP/SMB/MSSQL/FTP/LDAP rogue authentication server supporting NTLMv1/NTLMv2/LMv2, Extended Security NTLMSSP, and Basic HTTP authentication.
 Reference: [InveighZero GitHub Repository](https://github.com/Kevin-Robertson/InveighZero)
-•	Mimikatz 
+
+
+### Mimikatz 
 Mimikatz:
 Description: Mimikatz is a powerful post-exploitation tool that can extract plaintext passwords, hashes, PIN codes, and kerberos tickets from memory. It is commonly used for credential harvesting and pass-the-hash attacks.
 Reference: [Mimikatz GitHub Repository](https://github.com/gentilkiwi/mimikatz)
-•	Ranger
+
+### Ranger
 Ranger:
 Description: Ranger is an open-source, cross-platform file manager with a focus on providing a minimalistic and efficient interface. It is not primarily a security tool but can be used in various contexts, including security assessments.
 Reference: [Ranger GitHub Repository](https://github.com/ranger/ranger)
-•	AdExplorer 
+
+
+### AdExplorer 
 AdExplorer:
 Description: Active Directory Explorer (AdExplorer) is a tool from Sysinternals (now a part of Microsoft) that allows users to view and navigate the Active Directory database. It provides a graphical interface for exploring AD objects and their properties.
 Reference: [Sysinternals Suite](https://docs.microsoft.com/en-us/sysinternals/downloads/sysinternals-suite)
-•	CrackMapExec 
+
+
+### CrackMapExec 
 •	CrackMapExec (CME):
 Description: CrackMapExec is a post-exploitation tool that automates the assessment of large Active Directory networks. It can be used for various tasks, including lateral movement, execution of commands on remote systems, and gathering information about the network.
     Reference: [CrackMapExec GitHub Repository](https://github.com/byt3bl33d3r/CrackMapExec)
@@ -113,8 +130,9 @@ Description: CrackMapExec is a post-exploitation tool that automates the assessm
   root@payload$ cme smb 10.10.14.0/24 -u user -p 'Password' --local-auth -M mim
   root@payload$ cme mimikatz --server http --server-port 80
 
-Mitm6:
+### Mitm6:
 •	Description: Mitm6 is a penetration testing tool designed to perform Man-in-the-Middle (MitM) attacks against IPv4 networks by leveraging IPv6. It was developed to exploit the transition challenges organizations face when moving to IPv6. By intercepting and manipulating IPv6 traffic, Mitm6 can facilitate various attacks, including capturing sensitive information and executing network reconnaissance.
+
 •	Key Features:
 •	IPv6 Man-in-the-Middle Attacks: Mitm6 specializes in intercepting and manipulating IPv6 traffic, allowing attackers to insert themselves between communication endpoints.
 •	Packet Sniffing and Spoofing: The tool enables packet sniffing and spoofing, allowing attackers to capture and alter network traffic, leading to potential security vulnerabilities.
@@ -124,7 +142,9 @@ Mitm6:
 •	Man-in-the-Middle Assessments: Security professionals and penetration testers use Mitm6 to assess the security posture of networks by simulating MitM attacks.
 •	Reference:
 •	[Mitm6 GitHub Repository](https://github.com/fox-it/mitm6)
-ADRecon:
+
+
+### ADRecon:
 •	Description: ADRecon is an open-source tool designed for Active Directory (AD) enumeration and reconnaissance during penetration testing, red teaming, and security assessments. Developed in PowerShell, ADRecon automates the collection of information about an Active Directory environment, providing insights into its structure, users, groups, permissions, and potential vulnerabilities.
 •	Key Features:
 •	Comprehensive Enumeration: ADRecon comprehensively enumerates Active Directory objects, including users, groups, computers, trusts, trusts, ACLs (Access Control Lists), and other relevant information.
@@ -141,15 +161,19 @@ ADRecon:
 .\ADRecon.ps1 -CSV -FolderPath C:\ADReconOutput
 •	Active Directory Assessment and Privilege Escalation Script 
   powershell.exe -ExecutionPolicy Bypass ./ADAPE.ps1
+
+
 While there isn't a specific tool or script universally referred to as "Active Directory Assessment and Privilege Escalation Script," security professionals often use a combination of tools and scripts to assess and identify potential security vulnerabilities within Active Directory (AD) environments, including those related to privilege escalation. Let me provide you with a general overview:
 Active Directory Assessment:
-1.	BloodHound:
+
+### BloodHound:
 •	Description: BloodHound is a powerful tool for analyzing Active Directory environments. It visualizes the relationships and attack paths that users, computers, and groups have within an AD environment, helping identify potential security risks.
 •	Reference: [BloodHound GitHub Repository](https://github.com/BloodHoundAD/BloodHound)
 2.	PowerView:
 •	Description: PowerView is a PowerShell tool for situational awareness and post-exploitation on Windows networks. It is part of the PowerSploit project and can be used to gather information about AD users, groups, trusts, and more.
 •	Reference: [PowerSploit GitHub Repository](https://github.com/PowerShellMafia/PowerSploit)
-3.	ADRecon:
+
+### ADRecon:
 •	Description: As mentioned earlier, ADRecon is a PowerShell script designed for Active Directory enumeration during security assessments. It provides detailed information about AD objects and configurations.
 •	Reference: [ADRecon GitHub Repository](https://github.com/sense-of-security/ADRecon)
 Privilege Escalation:
@@ -159,7 +183,9 @@ Privilege Escalation:
 2.	Windows-Exploit-Suggester:
 •	Description: This tool suggests potential exploits based on the version of Windows running on the target system. While not specific to AD, it can be useful for identifying potential vulnerabilities that might lead to privilege escalation.
 •	Reference: [Windows Exploit Suggester GitHub Repository](https://github.com/AonCyberLabs/Windows-Exploit-Suggester)
-3.	Mimikatz:
+
+
+### Mimikatz:
 •	Description: As mentioned earlier, Mimikatz is a powerful post-exploitation tool that can extract plaintext passwords, hashes, and other credentials from memory, potentially aiding in privilege escalation.
 •	Reference: [Mimikatz GitHub Repository](https://github.com/gentilkiwi/mimikatz)
 •	Ping Castle 
@@ -182,7 +208,9 @@ pingcastle.exe --healthcheck --server <DOMAIN_CONTROLLER_IP> --user <USERNAME
 •	Risk Management: Organizations leverage PingCastle to assess and manage the risks associated with their Active Directory infrastructure.
 •	Reference:
 •	[PingCastle Official Website](https://www.pingcastle.com/)
-Kerbrute 
+
+
+### Kerbrute 
 ./kerbrute passwordspray -d <DOMAIN> <USERS.TXT> <PASSWORD>
 •	Description: Kerbrute is an open-source tool designed for performing Kerberos-based attacks, particularly focused on password spraying and brute-force attacks against Active Directory services. Developed in Go, Kerbrute is used by security professionals, penetration testers, and red teamers to test the strength of user passwords and identify potential weak points in Kerberos authentication.
 •	Key Features:
@@ -199,6 +227,7 @@ Kerbrute
 kerbrute userenum --dc <domain_controller_ip> -d <domain_name> usernames.txt
 Reference:
 •	[Kerbrute GitHub Repository](https://github.com/ropnop/kerbrute)
+
 Rubeus 
 Rubeus.exe asktgt /user:USER </password:PASSWORD [/enctype:DES|RC4|AES128|AES
   Rubeus.exe dump [/service:SERVICE] [/luid:LOGINID]
@@ -247,6 +276,10 @@ Install-Lab -ConfigurationFilePath .\MyLabConfiguration.ps1 -Verbose
 •	This command installs a lab environment based on the configuration defined in the specified PowerShell script.
 •	Reference:
 •	[AutomatedLab GitHub Repository](https://github.com/AutomatedLab/AutomatedLab)
+
+
+***
+
 Info about AD are (it can gather by tools such as ADRecon):
 •	Forest;
 •	Domain;
