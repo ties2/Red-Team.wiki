@@ -1,3 +1,9 @@
+review of Active Directory 
+
+
+
+
+
 Active Directory Attack
 
 * kerberoasting
@@ -15,6 +21,7 @@ Active Directory Attack
 ***
 
 * some useful essay:
+
 [Active Directory Attacks and Security Measures](https://medium.com/@nirvana.elahi/active-directory-attacks-and-security-measures-484174b42cd5
 )
 ***
