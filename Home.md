@@ -1,5 +1,10 @@
 # Red Team Topics
 
+Module 1: Introduction
+
+* Definition
+
+* Adversary Emulation
 
 * [Terminology of the red team](https://github.com/ties2/Red-Team/wiki/Terminology-of-the-red-team)
  
@@ -8,6 +13,22 @@
 * [Familiarity with threat intelligence](https://github.com/ties2/Red-Team/wiki/Familiarity-with-threat-intelligence)
  
 * [Formation of the red team and its duties](https://github.com/ties2/Red-Team/wiki/Formation-of-the-red-team-and-its-duties)
+
+
+
+***
+
+
+Module 2: BAS
+
+
+
+***
+
+
+
+
+
 
 * Create access
 
