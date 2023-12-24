@@ -12,14 +12,13 @@ Module 1: Introduction
 
 * [Terminology of the red team](https://github.com/ties2/Red-Team/wiki/Terminology-of-the-red-team)
 
-1.2 BAS(bridge attack simulation)
- 
-1.3 [MITRE review framework](https://github.com/ties2/Red-Team/wiki/MITRE-review-framework)
-
 * [Familiarity with threat intelligence](https://github.com/ties2/Red-Team/wiki/Familiarity-with-threat-intelligence)
  
 * [Formation of the red team and its duties](https://github.com/ties2/Red-Team/wiki/Formation-of-the-red-team-and-its-duties)
 
+1.2 BAS(bridge attack simulation)
+ 
+1.3 [MITRE review framework](https://github.com/ties2/Red-Team/wiki/MITRE-review-framework)
 
 
 ***
