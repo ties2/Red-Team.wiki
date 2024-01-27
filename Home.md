@@ -94,3 +94,4 @@ Module 2: BAS
 
 [Red Team playbook](bb)
 
+[Red Team learning‐part 1](https://github.com/ties2/Red-Team/wiki/Red-Team-learning%E2%80%90part-1)
